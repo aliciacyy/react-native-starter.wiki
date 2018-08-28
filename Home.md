@@ -22,6 +22,8 @@ https://facebook.github.io/react-native/docs/signed-apk-android
 
 `keytool -genkey -v -keystore my-release-key.keystore -alias my-key-alias -keyalg RSA -keysize 2048 -validity 10000`
 
+Set the generated file my-release-key.keystore under android/app in your project.
+
 Follow above instructions on editing `gradle.properties`
 
 cd to android folder
