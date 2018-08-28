@@ -1,0 +1,31 @@
+# CLI
+
+## Initialize new project
+
+`react-native init projectname --version 0.55.4`
+
+Current version 0.55.6 has bug, so use older version.
+
+https://stackoverflow.com/questions/51178688/unexpected-token-import-as-error-when-creating-new-react-native-project
+
+## Check react-native version
+
+`react-native -v`
+
+## Run react native
+
+`react-native run-android`
+
+## Generate APK
+
+https://facebook.github.io/react-native/docs/signed-apk-android
+
+`keytool -genkey -v -keystore my-release-key.keystore -alias my-key-alias -keyalg RSA -keysize 2048 -validity 10000`
+
+Follow above instructions on editing `gradle.properties`
+
+cd to android folder
+
+`gradlew assembleRelease`
+
+APK is inside `\android\app\build\outputs\apk`
