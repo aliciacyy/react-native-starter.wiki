@@ -1,5 +1,8 @@
 # CLI
 
+## Check connected devices
+`adb devices`
+
 ## Initialize new project
 
 `react-native init projectname --version 0.55.4`
