@@ -1,5 +1,8 @@
 # CLI
 
+## rallycoding ES Lint
+`npm install --save-dev eslint-config-rallycoding`
+
 ## Check connected devices
 `adb devices`
 
