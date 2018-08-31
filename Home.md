@@ -3,6 +3,12 @@
 ## rallycoding ES Lint
 `npm install --save-dev eslint-config-rallycoding`
 
+## Firebase
+`npm i --save firebase@5.0.3`
+
+## React Redux
+`npm install --save react-redux redux`
+
 ## Check connected devices
 `adb devices`
 
