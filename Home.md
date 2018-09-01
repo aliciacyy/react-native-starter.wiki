@@ -6,6 +6,9 @@
 ## Firebase
 `npm i --save firebase@5.0.3`
 
+## Redux Thunk
+`npm install --save redux-thunk`
+
 ## React Redux
 `npm install --save react-redux redux`
 
