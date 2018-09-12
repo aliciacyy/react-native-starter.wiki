@@ -12,6 +12,9 @@
 ## React Redux
 `npm install --save react-redux redux`
 
+## React Router (navigation)
+npm install --save react-native-router-flux
+
 ## Check connected devices
 `adb devices`
 
