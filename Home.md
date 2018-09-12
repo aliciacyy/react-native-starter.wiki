@@ -26,6 +26,8 @@ Current version 0.55.6 has bug, so use older version.
 
 https://stackoverflow.com/questions/51178688/unexpected-token-import-as-error-when-creating-new-react-native-project
 
+https://github.com/facebook/react-native/issues/14209
+
 ## Check react-native version
 
 `react-native -v`
